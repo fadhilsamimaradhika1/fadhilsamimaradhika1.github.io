@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fadhil Sami Maradhika - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Ikon dari Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR (Menu Atas) -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <img src="ITTS.jpg" alt="ITTS" class="logo-img" />
+            <span>Portofolio</span>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Tombol mode gelap/terang -->
+        <button class="theme-toggle" id="themeToggle" type="button">
+            <span class="theme-knob"></span>
+            <span class="theme-label">Dark</span>
+        </button>
+
+        <!-- Tombar hamburger untuk mobile -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION (Bagian pembuka) -->
+<section id="home" class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1 class="hero-title">Halo, Saya <span>Fadhil Sami Maradhika</span></h1>
+            <p class="hero-subtitle">| Mahasiswa ITTS | Front-End Developer |</p>
+            <p class="hero-description">Saya adalah mahasiswa ITTS yang memiliki passion dalam dunia teknologi, khususnya web development dan jaringan komputer.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Lihat Proyek Saya</a>
+                <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-avatar">
+                <img src="foto.png" alt="Foto Fadhil Sami"/>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT SECTION (Tentang Saya) -->
+<section id="about" class="about">
+    <div class="container">
+        <h2 class="section-title">Tentang Saya</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Saya adalah Mahasiswa aktif di ITTS (Institut Teknologi Tangerang Selatan) yang sedang menempuh pendidikan di jurusan Teknik Informatika (IT). Dengan minat yang kuat di bidang teknologi, saya terus mengembangkan kemampuan dalam pemrograman web, administrasi jaringan, dan troubleshooting.</p>
+                <p>Selama di ITTS, saya telah mengikuti berbagai pelatihan dan project yang memperkuat skill saya dalam dunia IT. Saya percaya bahwa teknologi adalah masa depan dan saya ingin menjadi bagian dari perubahan positif tersebut.</p>
+                <div class="about-stats">
+                    <div class="stat"><h3>2</h3><p>Project Selesai</p></div>
+                    <div class="stat"><h3>Belum Ada</h3><p>Tahun Pengalaman</p></div>
+                    <div class="stat"><h3>ITTS</h3><p>Mahasiswa Teknik Informatika</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS SECTION (Keahlian) -->
+<section id="skills" class="skills">
+    <div class="container">
+        <h2 class="section-title">Keahlian Saya</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML</h3>
+                <div class="skill-bar"><div class="skill-progress" data-skill="90"></div></div>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS</h3>
+                <div class="skill-bar"><div class="skill-progress" data-skill="85"></div></div>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+                <div class="skill-bar"><div class="skill-progress" data-skill="75"></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS SECTION (Proyek) -->
+<section id="projects" class="projects">
+    <div class="container">
+        <h2 class="section-title">Proyek Saya</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image"><img src="image.png" alt="Project" class="project-img" /></div>
+                <div class="project-content">
+                    <h3>Jejak Para Penemu Dunia</h3>
+                    <p>Website edukatif menggunakan HTML, CSS, JavaScript.</p>
+                    <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <div class="project-links"><a href="https://fadhilsami.github.io" target="_blank" class="btn btn-small"><i class="fab fa-github"></i> GitHub</a></div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image"><img src="bp3-removebg-preview.png" alt="Project" class="project-img"></i></div>
+                <div class="project-content">
+                    <h3>Website Sekolah</h3>
+                    <p>Website resmi sekolah dengan desain modern.</p>
+                    <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <div class="project-links"><a href="https://smksbpprmai.github.io" target="_blank" class="btn btn-small"><i class="fab fa-github"></i> GitHub</a></div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image"><i class="fas fa-graduation-cap"></i></div>
+                <div class="project-content">
+                    <h3></h3>
+                    <p></p>
+                    <div class="project-tech"><span></span><span></span><span></span></div>
+                    <div class="project-links"><a href="" target="_blank" class="btn btn-small"><i class="fab fa-"></i></a></div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image"><i class="fas fa-graduation-cap"></i></div>
+                <div class="project-content">
+                    <h3></h3>
+                    <p></p>
+                    <div class="project-tech"><span></span><span></span><span></span></div>
+                    <div class="project-links"><a href="" target="_blank" class="btn btn-small"><i class="fab fa-"></i></a></div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image"><i class="fas fa-graduation-cap"></i></div>
+                <div class="project-content">
+                    <h3></h3>
+                    <p></p>
+                    <div class="project-tech"><span></span><span></span><span></span></div>
+                    <div class="project-links"><a href="" target="_blank" class="btn btn-small"><i class="fab fa-"></i></a></div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image"><i class="fas fa-graduation-cap"></i></div>
+                <div class="project-content">
+                    <h3></h3>
+                    <p></p>
+                    <div class="project-tech"><span></span><span></span><span></span></div>
+                    <div class="project-links"><a href="" target="_blank" class="btn btn-small"><i class="fab fa-"></i></a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION (Form di kiri, Info di kanan) -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">Hubungi Saya</h2>
+        <div class="contact-wrapper">
+    <!-- INFO KIRI -->
+    <div class="contact-info">
+        <h3>Mari Terhubung</h3>
+        <p>Saya selalu terbuka untuk diskusi tentang teknologi, project kolaborasi, atau sekadar ngobrol santai.</p>
+        <div class="contact-details">
+            <div class="contact-item"><i class="fas fa-envelope"></i><span>samif7759@gmail.com</span></div>
+            <div class="contact-item"><i class="fas fa-phone"></i><span>+62 812-8335-3947</span></div>
+            <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>ITTS - (Institut Teknologi Tangerang Selatan)</span></div>
+        </div>
+        <div class="social-links">
+            <a href="https://github.com/zckdmse" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/fadhil-sami" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/zckdmse/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/6281283353947" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <!-- FORM KANAN -->
+    <div class="contact-form">
+        <div data-fs-success></div>
+        <div data-fs-error></div>
+        <form id="contact-form">
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Nama Lengkap" data-fs-field required />
+                <span data-fs-error="name"></span>
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Alamat Email" data-fs-field required />
+                <span data-fs-error="email"></span>
+            </div>
+            <div class="form-group">
+                <input type="text" name="subject" placeholder="Subjek" data-fs-field />
+                <span data-fs-error="subject"></span>
+            </div>
+            <div class="form-group">
+                <textarea name="message" rows="5" placeholder="Pesan Anda..." data-fs-field required></textarea>
+                <span data-fs-error="message"></span>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn" data-fs-submit-btn>Kirim Pesan</button>
+        </form>
+    </div>
+</div>
+</section>
+
+<script src="script.js"></script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+</body>
+</html>
